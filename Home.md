@@ -15,7 +15,7 @@ Fragmentation 框架可以实现单Activity + 多Fragment的框架
 
 # 项目结构
 
-- fragmentation 为了方便大家使用，实现了Activity 和Fragment，可以extends SupportActivity和SupportFragment ，就可以使用了
+- fragmentation 为了方便大家使用，实现了Activity 和Fragment，可以extends SupportActivity和SupportFragment
 - fragmentation—core 核心库，启动、事务、动画、启动模式等等一切核心实现，都是在这里
 - fragmentation—swipeback 支持界面滑动退出
 
